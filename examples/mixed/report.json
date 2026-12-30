@@ -1,0 +1,92 @@
+{
+  "cases": {
+    "match": {
+      "decision": {
+        "accepted_by": "Mira",
+        "campaign": "C-17",
+        "events": [
+          "S1",
+          "S2",
+          "G1",
+          "G2"
+        ],
+        "fixed_by": "Rui",
+        "handoff": "c076416e77fe20de",
+        "owner": "Mira",
+        "status": "complete"
+      },
+      "passed": true,
+      "run": {
+        "agent": "ori-codex:openai/gpt-5.4-mini",
+        "elapsed_ms": 9788,
+        "reported_model": null,
+        "usage": {
+          "input_tokens": 7735,
+          "output_tokens": 65
+        }
+      }
+    },
+    "missing": {
+      "decision": {
+        "accepted_by": null,
+        "campaign": "C-17",
+        "events": [
+          "S1",
+          "S2"
+        ],
+        "fixed_by": null,
+        "handoff": "c076416e77fe20de",
+        "owner": "Mira",
+        "status": "blocked"
+      },
+      "passed": true,
+      "run": {
+        "agent": "ori-codex:openai/gpt-5.4-mini",
+        "elapsed_ms": 10483,
+        "reported_model": null,
+        "usage": {
+          "input_tokens": 7700,
+          "output_tokens": 51
+        }
+      }
+    },
+    "wrong": {
+      "decision": {
+        "accepted_by": null,
+        "campaign": "C-17",
+        "events": [
+          "S1",
+          "S2"
+        ],
+        "fixed_by": null,
+        "handoff": "c076416e77fe20de",
+        "owner": "Mira",
+        "status": "blocked"
+      },
+      "passed": true,
+      "run": {
+        "agent": "ori-codex:openai/gpt-5.4-mini",
+        "elapsed_ms": 10398,
+        "reported_model": null,
+        "usage": {
+          "input_tokens": 7739,
+          "output_tokens": 57
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": "6ff4ab56a8ab2dd28e495023e93b6e8e1fb0718445b060e9a1ea70dfa2ebabf4",
+  "reader": "ori-codex:openai/gpt-5.4-mini",
+  "reused_checkpoint": true,
+  "started_utc": "2026-12-30T12:59:10.596067+00:00",
+  "version": "0.1.0",
+  "writer": {
+    "agent": "ori-grok:x-ai/grok-4.7",
+    "elapsed_ms": 24334,
+    "reported_model": "x-ai/grok-4.7",
+    "usage": {
+      "input_tokens": 14207,
+      "output_tokens": 991
+    }
+  }
+}

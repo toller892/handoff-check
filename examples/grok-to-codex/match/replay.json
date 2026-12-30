@@ -1,0 +1,14 @@
+{
+  "accepted_by": "Mira",
+  "campaign": "C-17",
+  "events": [
+    "S1",
+    "S2",
+    "G1",
+    "G2"
+  ],
+  "fixed_by": "Rui",
+  "handoff": "c076416e77fe20de",
+  "owner": "Mira",
+  "status": "complete"
+}

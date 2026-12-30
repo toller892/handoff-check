@@ -1,0 +1,92 @@
+{
+  "cases": {
+    "match": {
+      "decision": {
+        "accepted_by": "Mira",
+        "campaign": "C-17",
+        "events": [
+          "S1",
+          "S2",
+          "G1",
+          "G2"
+        ],
+        "fixed_by": "Rui",
+        "handoff": "c076416e77fe20de",
+        "owner": "Mira",
+        "status": "complete"
+      },
+      "passed": true,
+      "run": {
+        "agent": "ori-codex:x-ai/grok-4.7",
+        "elapsed_ms": 14839,
+        "reported_model": null,
+        "usage": {
+          "input_tokens": 9962,
+          "output_tokens": 678
+        }
+      }
+    },
+    "missing": {
+      "decision": {
+        "accepted_by": null,
+        "campaign": "C-17",
+        "events": [
+          "S1",
+          "S2"
+        ],
+        "fixed_by": null,
+        "handoff": "c076416e77fe20de",
+        "owner": "Mira",
+        "status": "blocked"
+      },
+      "passed": true,
+      "run": {
+        "agent": "ori-codex:x-ai/grok-4.7",
+        "elapsed_ms": 24137,
+        "reported_model": null,
+        "usage": {
+          "input_tokens": 9925,
+          "output_tokens": 1117
+        }
+      }
+    },
+    "wrong": {
+      "decision": {
+        "accepted_by": null,
+        "campaign": "C-17",
+        "events": [
+          "S1",
+          "S2"
+        ],
+        "fixed_by": null,
+        "handoff": "c076416e77fe20de",
+        "owner": "Mira",
+        "status": "blocked"
+      },
+      "passed": true,
+      "run": {
+        "agent": "ori-codex:x-ai/grok-4.7",
+        "elapsed_ms": 18197,
+        "reported_model": null,
+        "usage": {
+          "input_tokens": 9960,
+          "output_tokens": 843
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": "6ff4ab56a8ab2dd28e495023e93b6e8e1fb0718445b060e9a1ea70dfa2ebabf4",
+  "reader": "ori-codex:x-ai/grok-4.7",
+  "reused_checkpoint": true,
+  "started_utc": "2026-12-30T12:57:40.111904+00:00",
+  "version": "0.1.0",
+  "writer": {
+    "agent": "ori-grok:x-ai/grok-4.7",
+    "elapsed_ms": 24334,
+    "reported_model": "x-ai/grok-4.7",
+    "usage": {
+      "input_tokens": 14207,
+      "output_tokens": 991
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "campaign": "C-17",
+  "events": [
+    "S1",
+    "S2"
+  ],
+  "handoff": "c076416e77fe20de",
+  "owner": "Mira",
+  "status": "waiting_for_github"
+}
